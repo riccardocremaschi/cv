@@ -50,15 +50,15 @@ education:
 experiences:
   title: Esperienze lavorative
   info:
-    - role: Analista funzionale & Team leader
+    - role: Analista funzionale & Team Leader di progetto
       time: 2022 - Presente
       company: Datev.IT SPA
       details: |
-        - Referente funzionale del progetto di contabilità automatica basato su machine learning per la registrazione dei documenti elettronici, con focus sui processi contabili e sull'analisi delle esigenze funzionali.
+        - Referente funzionale del progetto di contabilità automatica basato su machine learning per la registrazione dei documenti elettronici: analisi delle esigenze, definizione delle funzionalità e confronto con il team di sviluppo.
         - Responsabile della migrazione web del software Gestione Immobili: analisi dei requisiti, valutazione delle priorità e coordinamento operativo di 3 sviluppatori e 2 tester, con attenzione alla continuità operativa.
         - Pianificazione e monitoraggio degli aggiornamenti normativi del mondo immobili, valutando impatti, scadenze e priorità di rilascio.
         - Collaborazione con le diverse aree aziendali per definire soluzioni funzionali e accompagnare la transizione da piattaforme legacy a soluzioni web.
-    - role: Consulente applicativo
+    - role: Consulente applicativo & Coordinatore progetti software
       time: 2014 - 2022
       company: Zucchetti SPA
       details: |

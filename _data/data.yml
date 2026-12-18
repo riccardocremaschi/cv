@@ -54,23 +54,24 @@ experiences:
       time: 2022 - Presente
       company: Datev.IT SPA
       details: |
-        - Referente funzionale del progetto di contabilità automatica basato su machine learning per la registrazione dei documenti elettronici: analisi delle esigenze, definizione delle funzionalità e confronto con il team di sviluppo.
-        - Responsabile della migrazione web del software Gestione Immobili: analisi dei requisiti, valutazione delle priorità e coordinamento operativo di 3 sviluppatori e 2 tester, con attenzione alla continuità operativa.
-        - Pianificazione e monitoraggio degli aggiornamenti normativi del mondo immobili, valutando impatti, scadenze e priorità di rilascio.
-        - Collaborazione con le diverse aree aziendali per definire soluzioni funzionali e accompagnare la transizione da piattaforme legacy a soluzioni web.
+        - **Contabilità automatica (machine learning).** Referente funzionale del progetto per la registrazione automatizzata dei documenti elettronici: raccolta e analisi delle esigenze, definizione dei requisiti e delle funzionalità, confronto con il team di sviluppo sulle soluzioni da realizzare.
+        - **Migrazione web di Gestione Immobili.** Responsabile del coordinamento funzionale della transizione da piattaforma legacy al web: analisi dei requisiti, valutazione delle priorità e organizzazione del lavoro di 3 sviluppatori e 2 tester, con attenzione alla continuità operativa per gli utenti.
+        - **Aggiornamenti normativi.** Valutazione degli impatti delle novità normative in ambito immobiliare sulle funzionalità software; pianificazione e monitoraggio delle attività, delle scadenze e delle priorità di rilascio.
+        - **Collaborazione interfunzionale.** Confronto con sviluppo, tester e altre aree aziendali per chiarire i requisiti, affrontare le criticità e definire soluzioni applicative nell'evoluzione dei prodotti.
     - role: Consulente applicativo & Coordinatore progetti software
       time: 2014 - 2022
       company: Zucchetti SPA
       details: |
-        - Raccolta e analisi delle esigenze dei clienti e coordinamento operativo di progetti software per clienti medio-grandi, organizzando le attività dei gruppi coinvolti e monitorando priorità, scadenze e criticità.
-        - Gestione della relazione con circa 100 studi professionali e 10 associazioni di categoria, approfondendone processi operativi e necessità applicative.
-        - Consulenza e formazione sui software gestionali, con valutazione dell'impegno richiesto e proposta di servizi in risposta ai bisogni dei clienti.
+        - **Analisi delle esigenze e dei processi.** Raccolta e approfondimento delle richieste di clienti medio-grandi, comprensione dei flussi operativi e individuazione delle soluzioni gestionali più adatte alle necessità applicative.
+        - **Coordinamento dei progetti.** Organizzazione delle attività dei gruppi coinvolti, gestione delle priorità e monitoraggio di scadenze, criticità e stato di avanzamento delle commesse.
+        - **Relazione con i clienti.** Gestione dei rapporti con circa 100 studi professionali e 10 associazioni di categoria, con confronto sulle esigenze applicative e sui processi di lavoro.
+        - **Consulenza e formazione.** Affiancamento degli utenti nell'utilizzo dei software gestionali, stima dell'impegno necessario per gli interventi e proposta di servizi aggiuntivi in risposta alle esigenze emerse.
     - role: Assistenza clienti & Analista conversione dati
       time: 2009 - 2014
       company: Zucchetti SPA
       details: |
-        - Analisi, progettazione e supervisione dello sviluppo di strumenti di conversione dati, verificandone qualità e affidabilità.
-        - Assistenza applicativa e tecnica ai clienti, con approfondimento delle problematiche operative.
+        - **Conversioni dati.** Analisi, progettazione e supervisione dello sviluppo di strumenti di migrazione dei dati, con verifiche sulla correttezza e affidabilità dei risultati.
+        - **Assistenza applicativa.** Supporto tecnico e funzionale ai clienti, analisi delle problematiche operative e collaborazione alla loro risoluzione.
 projects:
   title: Competenze tecniche e di dominio
   assignments:
